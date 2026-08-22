@@ -30,17 +30,17 @@ def search_dishes(dishes:list[dict], max_price = int , status = None) -> list:
 
     return search_list
 
-def sort_dishes_by_price_desc(dishes:list[dict]) -> list:
-    sort_list = dishes.copy
-    tempt = 0
-    for i in sort_list:
-        for j in sort_list-i:
-            if i["price"] < j["price"]:
-                tempt = i["price"]
-                i["price"] = j["price"]
-                j["price"] = tempt
+# def sort_dishes_by_price_desc(dishes:list[dict]) -> list:
+#     sort_list = dishes.copy
+#     tempt = 0
+#     for i in sort_list:
+#         for j in sort_list-i:
+#             if i["price"] < j["price"]:
+#                 tempt = i["price"]
+#                 i["price"] = j["price"]
+#                 j["price"] = tempt
 
-    return sort_list
+#     return sort_list
     
 
 if __name__ == "__main__":
@@ -54,8 +54,8 @@ if __name__ == "__main__":
     for i in search_dishes(raw_dishes, max_price, status):
         print(f"{i}\n")
 
-    print("Danh sách sau khi được sắp xếp là: ")
-    for i in sort_dishes_by_price_desc(raw_dishes):
-        print(f"{i}\n")
+    # print("Danh sách sau khi được sắp xếp là: ")
+    # for i in sort_dishes_by_price_desc(raw_dishes):
+    #     print(f"{i}\n")
     
    
